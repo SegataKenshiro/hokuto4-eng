@@ -6,8 +6,10 @@ English translation patch for **Hokuto no Ken 4: Shichisei Haken Den - Hokuto Sh
 Years after Kenshiro's saga, a young heir of the Hokuto Soke sets out to become the successor of
 Hokuto Shinken, while the Dark Nanto and the Gento Koken rise again.
 
-**Version 1.0 — 28 November 2026.** Download the patch from the
+**Version 1.0 — 29 November 2026.** Download the patch from the
 [Releases](../../releases) page or from the [`patch`](patch) folder.
+
+Also on Romhacking.net: https://www.romhacking.net/translations/8239/
 
 | | | |
 |---|---|---|
@@ -99,7 +101,8 @@ ends the message. `「` opens a spoken line, `※` marks a line with no speaker 
 - Tested in emulation (MAME and Mesen): prologue, menus, shop, battle, saving.
   Not yet tested on original hardware: reports are welcome in the [Issues](../../issues).
 - An Italian translation by the same author is also available:
-  [hokuto4-ita-patch](https://github.com/SegataKenshiro/hokuto4-ita-patch).
+  [hokuto4-ita-patch](https://github.com/SegataKenshiro/hokuto4-ita-patch)
+  (on Romhacking.net: https://www.romhacking.net/translations/8229/).
 
 ## Credits
 
