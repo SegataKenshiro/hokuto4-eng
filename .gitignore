@@ -1,0 +1,4 @@
+# ROMs are copyrighted: never in the repository
+*.nes
+*.sav
+.DS_Store
